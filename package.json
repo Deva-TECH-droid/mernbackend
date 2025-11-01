@@ -1,0 +1,25 @@
+{
+  "name": "mernbackend",
+  "version": "1.0.0",
+  "description": "MERN backend server using Express and MongoDB",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js -e js,hbs"
+  },
+  "keywords": [
+    "mern",
+    "backend",
+    "express",
+    "mongodb",
+    "api"
+  ],
+  "author": "Devansh Upadhyay",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "hbs": "^4.2.0",
+    "mongoose": "^8.19.2"
+  },
+  "devDependencies": {}
+}

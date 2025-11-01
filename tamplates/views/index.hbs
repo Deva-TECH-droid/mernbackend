@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | DEVA TECH MERN Backend</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  {{>navbar}}
+  
+
+  <header class="hero-section">
+    <div class="hero-content">
+      <h1>Welcome to <span>DEVA TECH MERN Backend</span></h1>
+      <p>
+        A powerful and modern backend system built with <strong>MongoDB</strong>,
+        <strong>Express</strong>, <strong>React</strong>, and <strong>Node.js</strong>.
+      </p>
+      <div class="hero-buttons">
+        <a href="/register" class="btn-primary">Get Started</a>
+        <a href="/login" class="btn-secondary">Login</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="/images/server-illustration.jpg" alt="Server Illustration">
+    </div>
+  </header>
+
+  <section class="features-section">
+    <h2>Why Choose DEVA TECH?</h2>
+    <div class="features-container">
+      <div class="feature-card">
+        <h3>⚡ Fast Performance</h3>
+        <p>
+          Experience blazing-fast responses and optimized database connections using MongoDB and Express.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🧩 Modular Design</h3>
+        <p>
+          Built with a clean architecture, easy to scale and maintain for future enhancements.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🔒 Secure Authentication</h3>
+        <p>
+          Includes robust user registration and login with password encryption and validation.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🌐 RESTful APIs</h3>
+        <p>
+          Designed to handle API requests efficiently for both frontend and mobile integration.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="about-content">
+      <h2>About the Project</h2>
+      <p>
+        DEVA TECH MERN Backend is a complete backend system developed to simplify
+        full-stack web development. With seamless MongoDB integration, Express routing,
+        and reusable templates powered by Handlebars (HBS), this project is ideal for
+        creating secure and scalable applications.
+      </p>
+      <ul>
+        <li>🔧 Node.js + Express for server handling</li>
+        <li>🗄️ MongoDB + Mongoose for database management</li>
+        <li>🎨 HBS for templating and UI rendering</li>
+        <li>📦 Organized structure for easy code management</li>
+      </ul>
+      <a href="/about" class="btn-primary">Learn More</a>
+    </div>
+    <div class="about-image">
+      <img src="/images/mern-stack.svg" alt="MERN Stack Illustration">
+    </div>
+  </section>
+
+  <section class="testimonial-section">
+    <h2>What Developers Say</h2>
+    <div class="testimonial-container">
+      <div class="testimonial-card">
+        <p>
+          “The DEVA TECH MERN backend is incredibly easy to use and set up.
+          It’s a perfect starting point for any full-stack developer!”
+        </p>
+        <h4>— Alex Sharma, Web Developer</h4>
+      </div>
+
+      <div class="testimonial-card">
+        <p>
+          “I learned so much about connecting Node.js with MongoDB from this setup.
+          Everything is clean and well-documented.”
+        </p>
+        <h4>— Priya Singh, MERN Learner</h4>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© {{year}} DEVA TECH | Built with ❤️ by Devansh Upadhyay</p>
+      <ul class="footer-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/register">Register</a></li>
+        <li><a href="/login">Login</a></li>
+        <li><a href="/about">About</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
